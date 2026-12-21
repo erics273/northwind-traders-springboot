@@ -10,6 +10,7 @@ import java.util.List;
 @Repository
 public interface ProductRepository extends JpaRepository<Product, Long> {
 
+    //we need more than the default findById, findAll, etc...
     List<Product> findByName(String name);
     List<Product> findByCategory(String category);
     List<Product> findByPrice(BigDecimal price);
