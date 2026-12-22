@@ -14,7 +14,7 @@ public class CategoryService {
     private CategoryRepository categoryRepository;
 
     public CategoryService(CategoryRepository categoryRepository) {
-       this.categoryRepository = categoryRepository;
+        this.categoryRepository = categoryRepository;
     }
 
     //get all the categories
@@ -25,6 +25,5 @@ public class CategoryService {
     public Optional<Category> getCategoryById(Long id){
         return categoryRepository.findById(id);
     }
-
 
 }
